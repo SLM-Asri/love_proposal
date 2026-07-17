@@ -1,6 +1,6 @@
         function getJSOrganization() {
             const urlParams = new URLSearchParams(window.location.search);
-            return urlParams.get('name') || "";
+            return urlParams.get('name') || "Your_name";
         }
 
         const JSOrganization = getJSOrganization();
